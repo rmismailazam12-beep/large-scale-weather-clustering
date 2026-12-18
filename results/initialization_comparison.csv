@@ -1,0 +1,5 @@
+k,initialization,sample_size,evaluation_size,inertia,silhouette,min_cluster_size
+4,random,50000,3000,785349.020289,0.245898,3994
+4,k-means++,50000,3000,352224.915326,0.240374,1
+8,random,50000,3000,688813.038611,0.221429,3639
+8,k-means++,50000,3000,217593.743526,0.235852,1

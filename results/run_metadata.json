@@ -1,0 +1,57 @@
+{
+  "raw_rows": 1587257,
+  "clean_rows": 1586823,
+  "dropped_rows": 434,
+  "raw_columns": 13,
+  "encoded_features": 14,
+  "dataset_filename": "minute_weather.csv",
+  "dataset_sha256": "b0e075e9655b505afe40b75b53dcc7eeab70677ead4c3e98c58cbd8b8be82177",
+  "seed": 42,
+  "main_sample": 50000,
+  "search_sample": 8000,
+  "main_silhouette_sample": 3000,
+  "search_silhouette_sample": 3000,
+  "ward_sample": 3000,
+  "max_k": 100,
+  "silhouette_candidates": [
+    2,
+    3,
+    4,
+    5,
+    8,
+    10,
+    15,
+    20
+  ],
+  "highest_search_silhouette_k": 2,
+  "highest_search_silhouette": 0.3110165406054042,
+  "highest_k_refit_counts": {
+    "0": 49999,
+    "1": 1
+  },
+  "highest_k_refit_silhouette": null,
+  "chosen_k": 5,
+  "profiling_selection": "Exploratory coursework K=5 (bounded by max_k)",
+  "selected_model_inertia": 300823.5966049406,
+  "selected_model_silhouette": 0.24567785158849176,
+  "ward_k": 4,
+  "ward_cut_height": 74.91265474406158,
+  "ward_adjusted_rand_index": 0.4691302339832234,
+  "selected_cluster_counts": {
+    "0": 18612,
+    "1": 4000,
+    "2": 1,
+    "3": 10283,
+    "4": 17104
+  },
+  "theoretical_full_square_float64_gib": 18760.615835554898,
+  "theoretical_ward_square_float64_mib": 68.66455078125,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}
